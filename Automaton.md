@@ -1,0 +1,1 @@
+Automata are constructs that have gained sentience, either by accident or design.
